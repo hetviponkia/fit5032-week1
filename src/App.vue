@@ -6,8 +6,9 @@ import TheWelcome from './components/TheWelcome.vue'
 <template>
   <header>
     <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
-
+    
     <div class="wrapper">
+      <MyName />
       <HelloWorld msg="You did it!" />
     </div>
   </header>
@@ -16,6 +17,17 @@ import TheWelcome from './components/TheWelcome.vue'
     <TheWelcome />
   </main>
 </template>
+
+<script>
+  import MyName from './components/MyName.vue'
+
+  export default {
+    name: 'App',
+    components: {
+      MyName
+  }
+}
+</script>
 
 <style scoped>
 header {
